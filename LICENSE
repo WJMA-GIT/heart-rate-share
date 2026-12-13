@@ -1,46 +1,21 @@
-Copyright (c) 2026 WJMA-GIT (https://github.com/WJMA-GIT)
+MIT License
 
-Personal Non-Commercial License v1.0
-Original repository: https://github.com/WJMA-GIT/heart-rate-share
+Copyright (c) 2026 WJMA-GIT
 
-Permission is hereby granted, free of charge, to any individual person, to
-use, copy, modify, merge, publish and distribute this software and its source
-code, subject to all of the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-1. NON-COMMERCIAL USE ONLY.
-   The software may not be used, in whole or in part, for any commercial
-   purpose. Commercial purpose includes, without limitation: selling the
-   software or any derivative of it; bundling it into a paid product or paid
-   service; using it to provide a paid service; and any use by or for a company
-   or other for-profit entity in the course of its business.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-2. ATTRIBUTION REQUIRED.
-   Any use, copy, modification, publication or distribution must clearly
-   identify the original author "WJMA-GIT" and link to the original repository
-   shown above. You may not remove, obscure or alter this notice.
-
-3. MODIFICATIONS.
-   Modified versions must carry prominent notices stating that they were
-   changed, and must remain under this same license.
-
-4. NO WARRANTY.
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
-   SOFTWARE OR ITS USE.
-
-5. TERMINATION.
-   Any breach of these conditions terminates your rights under this license
-   automatically.
-
-Commercial licensing is available separately from the author on request.
-
---------------------------------------------------------------------------
-简体中文说明（以英文条款为准）
-- 仅限个人非商业使用；任何商业用途均禁止。
-- 使用、复制、修改、发布或分发时，必须标明原作者「WJMA-GIT」并附上原仓库链接。
-- 修改后的版本必须注明已修改，并继续沿用本许可证。
-- 软件按「现状」提供，不附带任何担保。
-- 如需商业授权，请与作者另行联系。
---------------------------------------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
